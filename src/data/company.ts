@@ -107,6 +107,26 @@ export const CLIENTS: Client[] = [
     solutionType: "Business Solution Implementation",
     focusArea: "POS, Batch Tracking & Compliance",
   },
+  {
+    id: "mizpah-international-school",
+    name: "Mizpah International School",
+    industry: "Education",
+    category: "Education",
+    badge: "School Systems",
+    description: "School administration, fee records, and financial workflows for an international school in Ghana.",
+    solutionType: "Business Software & Training",
+    focusArea: "School Administration & Finance",
+  },
+  {
+    id: "ecobuild-solutions",
+    name: "Ecobuild Solutions Ltd",
+    industry: "Construction & Building",
+    category: "Construction",
+    badge: "Operations & Finance",
+    description: "Project operations, costing, and financial control for a construction company in Ghana.",
+    solutionType: "Business Software Implementation",
+    focusArea: "Project Costing & Financial Control",
+  },
 ];
 
 export const SOFTWARE_PLATFORMS: SoftwarePlatform[] = [
