@@ -58,6 +58,17 @@ export const COMPANY_INFO = {
 
 export const CLIENTS: Client[] = [
   {
+    id: "em-korsah-pharmacy-mart",
+    name: "EM-Korsah Pharmacy & Mart",
+    industry: "Pharmacy & Retail Mart",
+    category: "Retail & Pharmacy",
+    badge: "Pharmacy & Retail",
+    description:
+      "Pharmacy and mart operations covering inventory, point-of-sale, and day-to-day financial control.",
+    solutionType: "Business Software Implementation",
+    focusArea: "Pharmacy Inventory, POS & Retail Operations",
+  },
+  {
     id: "vivaldi-foods",
     name: "Vivaldi Foods Ltd",
     industry: "Food Processing & Distribution",
